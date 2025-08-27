@@ -1,0 +1,24 @@
+ public IActionResult AddStudents()
+        {
+            return View();
+        }
+        
+        
+        // GET: Display the form
+        public IActionResult AddStudentsPage()
+        {
+            return View(new AddStudentsModel());
+        }
+
+        // POST: Handle form submission
+        [HttpPost]
+        public IActionResult AddStudentsPage(AddStudentsModel model)
+        {
+            if (ModelState.IsValid)
+            {
+                // Process the data (save to database, etc.)
+                ViewBag.Message = $"Student '{model.FullName}' added successfully!";
+                return View("Success", model);
+            }
+            return View(model);
+        }

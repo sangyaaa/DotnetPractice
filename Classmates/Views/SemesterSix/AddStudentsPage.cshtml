@@ -1,0 +1,54 @@
+@model Classmates.Models.AddStudentsModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+<body>
+<div class="container mt-4">
+    <h2>Add New Student</h2>
+    
+    <!-- Display success message if ViewBag.Message exists -->
+    @if (ViewBag.Message != null)
+    {
+        <div class="alert alert-success" role="alert">
+            @ViewBag.Message
+        </div>
+    }
+    
+    <form asp-action="AddStudentsPage" method="post">
+        
+        <div class="mb-3">
+            <label asp-for="FullName" class="form-label"></label>
+            <input asp-for="FullName" class="form-control" placeholder="Enter full name"/>
+            <span asp-validation-for="FullName" class="text-danger"></span><br />
+
+
+            <label asp-for="Address" class="form-label"></label>
+            <input asp-for="Address" class="form-control" placeholder="Enter your address"/>
+            <span asp-validation-for="Address" class="text-danger"></span><br />
+
+             <label asp-for="ContactNum" class="form-label" for="ContactNum">Contact Number</label>
+            <input asp-for="ContactNum" class="form-control" id="ContactNum" name="ContactNum" placeholder="Enter your contact number" />
+             <span asp-validation-for="ContactNum" class="text-danger"></span><br />
+
+              <label asp-for="ParentName" class="form-label" for="ParentName">Parent Name</label>
+                <input asp-for="ParentName" class="form-control" id="ParentName" name="ParentName" placeholder="Enter your parent name"/>
+              <span asp-validation-for="ParentName" class="text-danger"></span><br />
+
+               <label asp-for="Email" class="form-label" for="Email">Email</label>
+                <input asp-for="Email" class="form-control" id="Email" name="Email" placeholder="Enter your email" />
+               <span asp-validation-for="Email" class="text-danger"></span><br />
+
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Add Student</button>
+    </form>
+</div>
+</body>
+</html>

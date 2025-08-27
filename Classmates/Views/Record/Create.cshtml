@@ -1,0 +1,186 @@
+@page
+@model Classmates.Views.Record.Create
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    
+    /*
+    Tech Stack: Bootstrap 5.3.0 CSS Framework
+
+    Delivery Method: CDN (Content Delivery Network)
+    Provider: Cloudflare CDN
+    Framework Type: Component-based CSS framework
+    Alternative Options: Tailwind CSS, Bulma, Foundation
+    */
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="mb-0">Add Student</h2>
+                </div>
+                <div class="card-body">
+                    <!-- Validation Summary -->
+                    <div id="validationSummary" class="alert alert-danger d-none" role="alert">
+                        <ul class="mb-0" id="errorList"></ul>
+                    </div>
+
+                    <form id="studentForm" action="/Student/Create" method="post">
+                        <!-- Name -->
+                        <div class="mb-3">
+                            <label for="Name" class="form-label">Name <span class="text-danger">*</span></label>
+                            <input type="text" id="Name" name="Name" class="form-control" required>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="Email" class="form-label">Email <span class="text-danger">*</span></label>
+                            <input type="email" id="Email" name="Email" class="form-control" required>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="mb-3">
+                            <label for="Phone" class="form-label">Phone</label>
+                            <input type="tel" id="Phone" name="Phone" class="form-control">
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Emergency Contact -->
+                        <div class="mb-3">
+                            <label for="EmergencyContact" class="form-label">Emergency Contact</label>
+                            <input type="text" id="EmergencyContact" name="EmergencyContact" class="form-control">
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Year -->
+                        <div class="mb-3">
+                            <label for="Year" class="form-label">Year <span class="text-danger">*</span></label>
+                            <select id="Year" name="Year" class="form-select" required>
+                                <option value="">Select Year</option>
+                                <option value="1">1st Year</option>
+                                <option value="2">2nd Year</option>
+                                <option value="3">3rd Year</option>
+                                <option value="4">4th Year</option>
+                            </select>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Semester -->
+                        <div class="mb-3">
+                            <label for="Semester" class="form-label">Semester <span class="text-danger">*</span></label>
+                            <select id="Semester" name="Semester" class="form-select" required>
+                                <option value="">Select Semester</option>
+                                <option value="1">1st Semester</option>
+                                <option value="2">2nd Semester</option>
+                            </select>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Date of Birth -->
+                        <div class="mb-3">
+                            <label for="DateOfBirth" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                            <input type="date" id="DateOfBirth" name="DateOfBirth" class="form-control" required>
+                            <div class="invalid-feedback"></div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <button type="button" class="btn btn-secondary me-md-2">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Save Student</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script>
+        // Basic form validation
+        document.getElementById('studentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const form = this;
+            const inputs = form.querySelectorAll('input[required], select[required]');
+            let isValid = true;
+            
+            // Clear previous validation
+            inputs.forEach(input => {
+                input.classList.remove('is-invalid');
+                const feedback = input.nextElementSibling;
+                if (feedback && feedback.classList.contains('invalid-feedback')) {
+                    feedback.textContent = '';
+                }
+            });
+            
+            // Validate required fields
+            inputs.forEach(input => {
+                if (!input.value.trim()) {
+                    input.classList.add('is-invalid');
+                    const feedback = input.nextElementSibling;
+                    if (feedback && feedback.classList.contains('invalid-feedback')) {
+                        feedback.textContent = `${input.previousElementSibling.textContent.replace(' *', '')} is required.`;
+                    }
+                    isValid = false;
+                }
+            });
+            
+            // Email validation
+            const email = document.getElementById('Email');
+            if (email.value && !isValidEmail(email.value)) {
+                email.classList.add('is-invalid');
+                const feedback = email.nextElementSibling;
+                if (feedback && feedback.classList.contains('invalid-feedback')) {
+                    feedback.textContent = 'Please enter a valid email address.';
+                }
+                isValid = false;
+            }
+            
+            // Date of Birth validation (must be in the past)
+            const dob = document.getElementById('DateOfBirth');
+            if (dob.value && new Date(dob.value) >= new Date()) {
+                dob.classList.add('is-invalid');
+                const feedback = dob.nextElementSibling;
+                if (feedback && feedback.classList.contains('invalid-feedback')) {
+                    feedback.textContent = 'Date of birth must be in the past.';
+                }
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // If validation passes, you can submit the form
+                alert('Form is valid! Ready to submit.');
+                // Uncomment the line below to actually submit the form
+                // form.submit();
+            }
+        });
+        
+        function isValidEmail(email) {
+            // return emailRegex.test(email);
+            return true;
+        }
+        
+        // Real-time validation
+        document.querySelectorAll('input, select').forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.hasAttribute('required') && !this.value.trim()) {
+                    this.classList.add('is-invalid');
+                } else {
+                    this.classList.remove('is-invalid');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\models\\addstudentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\models\\addstudentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\controllers\\sixsemesterapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\controllers\\sixsemesterapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\controllers\\semestersixapicontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\controllers\\semestersixapicontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\models\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\models\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\views\\semestersix\\addstudentspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\views\\semestersix\\addstudentspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\views\\semestersix\\addstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\views\\semestersix\\addstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|c:\\users\\hp\\downloads\\classmates-main\\classmates-main\\classmates\\controllers\\semestersix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8308FB7-6143-416C-944E-6BA207A15854}|Classmates\\Classmates.csproj|solutionrelative:classmates\\controllers\\semestersix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SemesterSix.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SemesterSix.cs",
+              "RelativeDocumentMoniker": "Classmates\\Controllers\\SemesterSix.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SemesterSix.cs",
+              "RelativeToolTip": "Classmates\\Controllers\\SemesterSix.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:58:30.711Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SixSemesterApiController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SixSemesterApiController.cs",
+              "RelativeDocumentMoniker": "Classmates\\Controllers\\SixSemesterApiController.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SixSemesterApiController.cs",
+              "RelativeToolTip": "Classmates\\Controllers\\SixSemesterApiController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T01:40:49.534Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SemesterSixApiController.cs.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SemesterSixApiController.cs.cs",
+              "RelativeDocumentMoniker": "Classmates\\Controllers\\SemesterSixApiController.cs.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Controllers\\SemesterSixApiController.cs.cs",
+              "RelativeToolTip": "Classmates\\Controllers\\SemesterSixApiController.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T01:46:31.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadME.md",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Models\\ReadME.md",
+              "RelativeDocumentMoniker": "Classmates\\Models\\ReadME.md",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Models\\ReadME.md",
+              "RelativeToolTip": "Classmates\\Models\\ReadME.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-21T01:55:18.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStudentsModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Models\\AddStudentsModel.cs",
+              "RelativeDocumentMoniker": "Classmates\\Models\\AddStudentsModel.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Models\\AddStudentsModel.cs",
+              "RelativeToolTip": "Classmates\\Models\\AddStudentsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T02:45:48.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Views\\SemesterSix\\AddStudents.cshtml",
+              "RelativeDocumentMoniker": "Classmates\\Views\\SemesterSix\\AddStudents.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Views\\SemesterSix\\AddStudents.cshtml",
+              "RelativeToolTip": "Classmates\\Views\\SemesterSix\\AddStudents.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowDEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T02:31:15.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddStudentsPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Views\\SemesterSix\\AddStudentsPage.cshtml",
+              "RelativeDocumentMoniker": "Classmates\\Views\\SemesterSix\\AddStudentsPage.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\classmates-main\\classmates-main\\Classmates\\Views\\SemesterSix\\AddStudentsPage.cshtml",
+              "RelativeToolTip": "Classmates\\Views\\SemesterSix\\AddStudentsPage.cshtml",
+              "ViewState": "AgIAAC4AAAAAMzMzMzMbwDUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T02:21:34.776Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

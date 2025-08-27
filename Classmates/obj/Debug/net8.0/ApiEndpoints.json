@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Classmates.Controllers.SixSemesterApiController",
+    "Method": "AddStudents",
+    "RelativePath": "api/SixSemesterApi/add-students",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Classmates.Models.AddStudentsModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Classmates.Controllers.SixSemesterApiController",
+    "Method": "GetStudent",
+    "RelativePath": "api/SixSemesterApi/get-students",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
